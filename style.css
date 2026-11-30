@@ -1,0 +1,185 @@
+/* Базові налаштування та космічний фон */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #070d1f;
+    background-image: radial-gradient(circle at top, #13234c 0%, #070d1f 70%);
+    color: #e6eefc;
+    line-height: 1.6;
+}
+
+/* Приховуємо прості теги <hr>, оскільки для поділу блоків використовуємо відступи та картки */
+hr {
+    display: none;
+}
+
+/* Шапка сайту та меню навігації */
+header {
+    background-color: #0d1936;
+    border-bottom: 2px solid #284b8a;
+    padding: 24px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 18px 0;
+    color: #7dd3fc;
+    font-size: 32px;
+    letter-spacing: 0.5px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Кнопки-посилання навігації */
+nav a {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #172a54;
+    color: #f0f9ff;
+    text-decoration: none;
+    border: 1px solid #3b82f6;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+    background-color: #38bdf8;
+    color: #061024;
+    border-color: #7dd3fc;
+    transform: translateY(-2px);
+}
+
+/* Основний контейнер сторінки */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Блоки розділів */
+section {
+    background-color: #0e1b3a;
+    border: 1px solid #243e73;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 28px;
+}
+
+/* Заголовки */
+h2 {
+    color: #38bdf8;
+    margin-top: 0;
+    font-size: 24px;
+}
+
+h3 {
+    color: #a5f3fc;
+    margin-top: 18px;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 14px;
+    color: #dce7fa;
+}
+
+/* Зображення */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid #2b4c8c;
+    margin: 16px 0;
+}
+
+/* Картки планет і блоків фактів */
+article {
+    background-color: #101f42;
+    border: 1px solid #294885;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* Списки */
+ul, ol {
+    margin: 10px 0 0 0;
+    padding-left: 24px;
+}
+
+li {
+    margin-bottom: 8px;
+    color: #e2ecff;
+}
+
+/* Підвал сайту */
+footer {
+    background-color: #0b142b;
+    border-top: 1px solid #223c70;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #9fb4dc;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 0;
+    color: #9fb4dc;
+}
+
+/* Адаптація для смартфонів */
+@media (max-width: 600px) {
+    header {
+        padding: 18px 14px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    nav a {
+        text-align: center;
+        padding: 12px;
+    }
+
+    main {
+        margin: 18px auto;
+        padding: 0 14px;
+    }
+
+    section,
+    article {
+        padding: 18px;
+        border-radius: 14px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+}
